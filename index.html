@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPORTS PH | Philippine Sports Journal</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="java.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="top-header">
+            <div class="brand">
+                <h1>SPORTS <span>PH</span></h1>
+                <p>THE PHILIPPINE SPORTS JOURNAL</p>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">HOME</a>
+            <a href="#featured">LATEST NEWS</a>
+            <a href="#sports">SPORTS</a>
+            <a href="#about">ABOUT</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- NEWS SECTION -->
+        <section class="news-layout" id="featured">
+
+
+            <!-- MAIN FEATURE -->
+            <div class="main-news">
+                <div class="main-image">
+                    <span>🏆</span>
+                </div>
+
+                <p class="category">FEATURED STORY</p>
+
+                <img src="images/featured1.webp" alt="Basketball" width="300" height="300"
+
+                <p> MANILA — Titing Manalili is keeping his eyes on the prize as Colegio de San Juan de Letran gears up for a tough challenge against the red-hot Jose Rizal University in the NCAA Season 102 men's basketball Final Four.
+Manalili and the Knights are set for a Finals-worthy matchup as the Lawrence Mangubat-led Heavy Bombers seek to end a 54-year title drought, but the veteran playmaker insisted that the individual storylines do not paint the whole picture.
+
+“Siyempre, yung mga tao, doon lagi sa kung sinong mas magaling. Pero sa akin, mag-champion lang ako, okay na,” said Manalili after Letran ousted Mapua University, 86-75, in the quarterfinals on Tuesday.</p>
+                
+
+    
+
+                <a href="#sports" class="read-more">EXPLORE SPORTS →</a>
+            </div>
+
+
+        </section>
+
+        <!-- SPORTS DIRECTORY -->
+        <section class="sports" id="sports">
+
+            <div class="section-heading">
+                <div>
+                    <p class="category">EXPLORE THE WORLD OF SPORTS</p>
+                    <h2>SPORTS DIRECTORY</h2>
+                    <p class="subtitle">
+                        DISCOVER THE DIFFERENT SPORTS PLAYED IN THE PHILIPPINES
+                    </p>
+                </div>
+            </div>
+
+            <!-- SEARCH BAR -->
+            <div class="search-area">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search a sport..."
+                    onkeyup="searchSport()"
+                >
+
+                <button onclick="searchSport()">SEARCH</button>
+                <button class="show-all" onclick="showAll()">SHOW ALL</button>
+            </div>
+
+            <p id="message"></p>
+
+            <!-- SPORTS CARDS -->
+            <div class="sport-container">
+
+                <a href="basketball.html" class="sport-card">
+                    <span class="logo">🏀</span>
+                    <h3>BASKETBALL</h3>
+                    <p>Explore basketball news and stories.</p>
+                </a>
+
+                <a href="volleyball.html" class="sport-card">
+                    <span class="logo">🏐</span>
+                    <h3>VOLLEYBALL</h3>
+                    <p>Discover volleyball updates and features.</p>
+                </a>
+
+                <a href="boxing.html" class="sport-card">
+                    <span class="logo">🥊</span>
+                    <h3>BOXING</h3>
+                    <p>Read about Filipino boxing athletes.</p>
+                </a>
+
+                <a href="football.html" class="sport-card">
+                    <span class="logo">⚽</span>
+                    <h3>FOOTBALL</h3>
+                    <p>Stay updated with football stories.</p>
+                </a>
+
+                <a href="esports.html" class="sport-card">
+                    <span class="logo">🎮</span>
+                    <h3>ESPORTS</h3>
+                    <p>Explore gaming and esports news.</p>
+                </a>
+
+                <a href="other-sports.html" class="sport-card">
+                    <span class="logo">🏅</span>
+                    <h3>OTHER SPORTS</h3>
+                    <p>Discover more sporting events.</p>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <h2>BEYOND THE GAME</h2>
+
+            <p>
+                Philippine sports cover more than just popular games.
+                Explore badminton, swimming, athletics, weightlifting,
+                taekwondo, cycling, chess, and many other sporting events.
+                SPORTS PH celebrates the passion and achievements
+                of Filipino athletes.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>SPORTS PH</h2>
+        <p>THE PHILIPPINE SPORTS JOURNAL</p>
+        <p>Celebrating the passion and stories of Philippine sports.</p>
+        <p>© 2026 SPORTS PH. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
